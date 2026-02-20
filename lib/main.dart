@@ -1,8 +1,14 @@
 import 'package:flutter/material.dart';
+import 'package:week_2/models/counter_model.dart';
 import 'package:week_2/views/home_page.dart';
+import 'package:provider/provider.dart';
+
 
 void main() {
-  runApp(const MyApp());
+  runApp(ChangeNotifierProvider(
+      create: (context) => CounterModel(),
+      child: MyApp()
+    ));
 }
 
 class MyApp extends StatelessWidget {

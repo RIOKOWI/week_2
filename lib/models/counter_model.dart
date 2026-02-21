@@ -9,4 +9,11 @@ class CounterModel extends ChangeNotifier {
     _angka++;
     notifyListeners();
   }
+
+  void decrement(){
+    if(_angka > 0){
+      _angka--;
+      notifyListeners();
+    }
+  }
 }
